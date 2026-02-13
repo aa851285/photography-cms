@@ -1,0 +1,55 @@
+{
+  "kind": "collectionType",
+  "collectionName": "orders",
+  "info": {
+    "singularName": "order",
+    "pluralName": "orders",
+    "displayName": "Order"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "orderNumber": {
+      "type": "uid"
+    },
+    "customerName": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "items": {
+      "type": "json"
+    },
+    "order_status": {
+      "type": "enumeration",
+      "enum": [
+        "pending",
+        "paid",
+        "failed",
+        "fulfilled",
+        "refunded"
+      ]
+    },
+    "stripeSessionId": {
+      "type": "string"
+    },
+    "total": {
+      "type": "decimal"
+    },
+    "stripePaymentIntentId": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "downloadToken": {
+      "type": "string"
+    },
+    "downloadExpiresAt": {
+      "type": "date"
+    }
+  }
+}
